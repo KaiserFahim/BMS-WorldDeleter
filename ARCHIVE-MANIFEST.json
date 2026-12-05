@@ -1,0 +1,10 @@
+{
+  "name": "WorldDeleter",
+  "repo": "BMS-WorldDeleter",
+  "live": false,
+  "artifact": null,
+  "source_root": "G:\\Github Repos\\WorldDeleter",
+  "upstream_remote": "",
+  "source_files": [],
+  "scope": "Local Minecraft fork/build source snapshot; upstream licenses retained; no rebuild performed"
+}

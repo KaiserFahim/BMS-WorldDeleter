@@ -1,0 +1,13 @@
+# Commands run from console after the server has fully loaded.
+# Bukkit dispatches console commands without the leading slash.
+commands:
+  - "world delete minecraft:events --confirm"
+  - "world delete minecraft:duels --confirm"
+
+# Wait this many seconds after ServerLoadEvent before running commands.
+# This gives other plugins time to finish delayed startup tasks.
+delay-seconds: 15
+
+# Safety clamp. 300 ticks = 15 seconds.
+# Set this to 0 only if you really want to allow a shorter delay.
+minimum-delay-ticks: 300

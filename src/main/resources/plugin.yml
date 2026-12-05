@@ -1,0 +1,8 @@
+name: WorldDeleter
+version: ${project.version}
+main: dev.worlddeleter.WorldDeleterPlugin
+api-version: "1.20"
+load: POSTWORLD
+folia-supported: true
+author: Kaiser-Fahim
+description: Runs configured world delete commands after the server finishes loading.
